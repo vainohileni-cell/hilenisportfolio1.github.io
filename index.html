@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  font-family: Arial, sans-serif;
+  background:#7b9dd2;
+  color:#222;
+}
+
+section{padding:20px 15px;display:flex;justify-content:center;}
+
+.container{width:95%;max-width:900px;}
+
+.card{
+  background:#f5d68c;
+  border-radius:30px;
+  padding:40px;
+  margin-bottom:20px;
+}
+
+/* HERO (LANDING PAGE) */
+.hero{
+  height:90vh;
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:center;
+  gap:40px;
+}
+
+.hero img{
+  width:280px;
+  height:280px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.hero-text{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.hero-text div{
+  color:#0f0f0f;
+  padding:12px 25px;
+  margin:5px 0;
+  font-size: 28px; /* increase size */
+}
+
+.about{text-align:center;}
+.about h2{margin-bottom:10px;}
+.about p{line-height:1.6;}
+
+.flex{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.small-card{
+  flex:1;
+  min-width:220px;
+}
+
+.image-box{
+  flex:1;
+  min-width:220px;
+  background:#333;
+  border-radius:30px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  height:300px;
+}
+
+.projects-title{
+  text-align:center;
+  font-size:2rem;
+  margin-bottom:10px;
+}
+
+.project{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.project span{
+  background:#e5c785;
+  padding:8px 20px;
+  border-radius:20px;
+  display:inline-block;
+  margin-bottom:10px;
+}
+
+.project img{
+  width:100%;
+  border-radius:30px;
+  height:100%;
+  object-fit:cover;
+}
+
+.cv{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.cv .card{
+  flex:1;
+  min-width:250px;
+  padding:50px 30px;
+  text-align:center;
+}
+
+.large-card{
+  padding:50px 30px;
+}
+
+.footer{
+  background:#f5d68c;
+  text-align:center;
+  padding:20px;
+}
+
+@media(max-width:600px){
+  .hero{height:auto;padding:40px 0;}
+}
+</style>
+</head>
+
+<body>
+
+<section>
+  <div class="container card hero">
+    <img src="images/profil.jpeg" alt="profile">
+    <div class="hero-text">
+      <div>Hileni Vaino</div>
+      <div>Graphic Designer</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container card about">
+    <h2>about me</h2>
+    <p>I am a passionate graphic designer who loves turning ideas into visually engaging 
+experiences . My work focuses on clear communication, thoughtful aesthetics, and 
+creative problem-solving, combining color, typography, and layout to tell meaningful 
+and impactful stories. I believe that good design goes beyond appearance it should 
+communicate, evoke emotion, and create a lasting impression. </p>
+
+<p>I enjoy exploring a wide range of styles, from playful and expressive to clean and 
+minimal, allowing me to adapt to different concepts and audiences. This flexibility 
+helps me approach each project with a fresh perspective, ensuring that every design 
+feels unique and intentional. I am constantly seeking new inspiration, learning new 
+techniques, and refining my skills to stay creative and relevant in a fast-evolving 
+design world.</p>
+
+<p>Whether working independently or collaborating with others, I value the process 
+just as much as the final outcome. I take time to understand the purpose behind each 
+project so I can create designs that not only look visually appealing but also connect 
+with people on a deeper level and serve a real function. 
+Driven by curiosity, attention to detail, and a genuine love for design, I put care and 
+thought into every piece I create. For me, design is not just a skill it is a way of ex
+pressing ideas, solving problems, and bringing concepts to life in a way that resonates 
+with others. </p>
+  </div>
+</section>
+
+<section>
+  <div class="container flex">
+    <div class="card small-card">
+      <h3>what i do</h3>
+      <p>*Logo Design</p>
+      <p>*Poster Design</p>
+       <p>*Socila Media Post Design</p>
+        <p>*Business Card Design</p>
+    </div>
+    <div class="image-box">
+      <img src="images/profil2.png" alt="What I Do" style="width:100%; height:100%; object-fit:cover; border-radius:30px;">
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="projects-title card">projects</div>
+
+    <div class="project">
+      <span>Album Design</span>
+      <img src="images/album.jpg">
+    </div>
+
+    <div class="project">
+      <span>Branding Project</span>
+      <img src="images/branding.jpg">
+    </div>
+
+    <div class="project">
+      <span>Graphics Work</span>
+      <img src="images/graphics.jpg">
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container cv">
+    <div class="card">
+      <h3>EDUCATION</h3>
+      <p>Collag Of The Arta
+New Media Design
+Present</p>
+      <p>Grade 11
+Immanual Shifidi High School
+2022</p>
+    </div>
+    <div class="card">
+      <h3>SKILLS</h3>
+      <p>• Communication</p>
+      <p>• Creativity</p>
+      <p>• Problem solving</p>
+      <p>• Time Management</p>
+      <p>• Adaptability</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container card about large-card">
+    <h3>LANGUAGES</h3>
+    <p>• English</p>
+     <p>• Afrikaans</p>
+     <p>• Dmara/Nama</p>
+   
+  </div>
+</section>
+
+<section>
+  <div class="container card about large-card">
+    <h3>CONTACT</h3>
+    <p>Email: vainohileni1@gmail.com</p>
+    <p>Phone: +1 (123) 456-7890</p>
+  </div>
+</section>
+
+<div class="footer">footer</div>
+
+</body>
+</html>
